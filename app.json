@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "MissionLauncher",
+    "slug": "missionlauncher",
+    "version": "1.0.0",
+    "sdkVersion": "48.0.0",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#031526"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.mission.launcher",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#031526"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.mission.launcher"
+    }
+  }
+}
